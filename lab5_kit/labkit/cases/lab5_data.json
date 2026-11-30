@@ -1,0 +1,8 @@
+{
+ "about": "Expected values for labkit/cases/lab5.py, generated from labkit/reference/lab5.py by generators/gen_cases.py. Do not edit by hand.",
+ "lab": 5,
+ "labkit_version": "2026.10.1",
+ "cases_sha256": "a7a206657bc6020f1a771f9dda263e40ab0a8d11a0f0d4967629388b13d0d273",
+ "expected": {},
+ "facts": {}
+}

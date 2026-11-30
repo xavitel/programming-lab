@@ -1,0 +1,8 @@
+{
+  "mnist_test_2k.csv.gz": {
+    "bytes": 428859,
+    "columns": 785,
+    "rows": 2000,
+    "sha256": "ec8676f705028f56f39ca8325755b1d0fdf647903678bab9d4d57eee065eaa2d"
+  }
+}
